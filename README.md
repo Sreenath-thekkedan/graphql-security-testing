@@ -1,0 +1,1 @@
+# graphql-security-testing
