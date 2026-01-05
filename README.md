@@ -1,4 +1,4 @@
-# 🔐 GraphQL Security Testing – Broken Access Control (BOLA / IDOR)
+# 🔐 GraphQL Security Testing - Broken Access Control (BOLA / IDOR)
 
 ## Overview
 This repository documents a **GraphQL security testing case study** conducted as part of the **HackerOne BugDB v1 challenge**.
